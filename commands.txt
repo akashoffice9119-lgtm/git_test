@@ -1,0 +1,6 @@
+git init > to initiatize
+git add > to send file to staging
+git status > for checking file status
+git commit > for commit the file or to send it to track area
+git restore filename > for restoring the deleted file
+git remote set-url origin > for setting git with github
